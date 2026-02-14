@@ -1,0 +1,6 @@
+menv/
+venv/
+__pycache__/
+*.pkl
+.ipynb_checkpoints/
+.idea/
